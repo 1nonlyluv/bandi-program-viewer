@@ -4,7 +4,7 @@
   "meta": {
     "title": "주간프로그램 계획표",
     "timezone": "Asia/Seoul",
-    "generatedAt": "2026-12-01T11:04:54+09:00",
+    "generatedAt": "2026-12-01T14:21:04+09:00",
     "defaultView": "now",
     "sourceLabel": "11월 5주차"
   },
@@ -1605,23 +1605,6 @@
             },
             {
               "id": "2026-12-03-1400-2",
-              "title": "봉성체",
-              "subtitle": "",
-              "categoryId": "routine",
-              "groupIds": [
-                "all"
-              ],
-              "staff": [],
-              "staffRole": "",
-              "location": "강당",
-              "tags": [
-                "봉성체",
-                "all",
-                "routine"
-              ]
-            },
-            {
-              "id": "2026-12-03-1400-3",
               "title": "해피 숫자 크리스마스 트리",
               "subtitle": "",
               "categoryId": "cognitive",
@@ -1640,7 +1623,7 @@
               ]
             },
             {
-              "id": "2026-12-03-1400-4",
+              "id": "2026-12-03-1400-3",
               "title": "다트게임",
               "subtitle": "",
               "categoryId": "physical",
@@ -4042,30 +4025,6 @@
       "startMin": 840,
       "endMin": 900,
       "section": "오후",
-      "title": "봉성체",
-      "subtitle": "",
-      "categoryId": "routine",
-      "groupIds": [
-        "all"
-      ],
-      "staff": [],
-      "staffRole": "",
-      "location": "강당",
-      "tags": [
-        "봉성체",
-        "all",
-        "routine"
-      ]
-    },
-    {
-      "id": "2026-12-03-1400-3",
-      "date": "2026-12-03",
-      "weekday": "목",
-      "start": "14:00",
-      "end": "15:00",
-      "startMin": 840,
-      "endMin": 900,
-      "section": "오후",
       "title": "해피 숫자 크리스마스 트리",
       "subtitle": "",
       "categoryId": "cognitive",
@@ -4084,7 +4043,7 @@
       ]
     },
     {
-      "id": "2026-12-03-1400-4",
+      "id": "2026-12-03-1400-3",
       "date": "2026-12-03",
       "weekday": "목",
       "start": "14:00",
