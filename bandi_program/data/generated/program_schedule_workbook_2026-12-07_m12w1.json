@@ -4,7 +4,7 @@
   "meta": {
     "title": "주간프로그램 계획표",
     "timezone": "Asia/Seoul",
-    "generatedAt": "2026-12-02T11:10:24+09:00",
+    "generatedAt": "2026-12-08T11:08:22+09:00",
     "defaultView": "now",
     "sourceLabel": "12월 1주차"
   },
@@ -213,7 +213,7 @@
               "subtitle": "크리스마스",
               "categoryId": "cognitive",
               "groupIds": [
-                "sarang"
+                "mideum"
               ],
               "staff": [
                 "김은비"
@@ -222,7 +222,7 @@
               "location": "강당",
               "tags": [
                 "종이접기",
-                "sarang",
+                "mideum",
                 "cognitive"
               ]
             },
@@ -232,7 +232,7 @@
               "subtitle": "맞춤형-활기담",
               "categoryId": "custom",
               "groupIds": [
-                "mideum"
+                "sarang"
               ],
               "staff": [
                 "이현주"
@@ -241,7 +241,7 @@
               "location": "강당",
               "tags": [
                 "요리조리쏙쏙",
-                "mideum",
+                "sarang",
                 "custom"
               ]
             }
@@ -654,19 +654,21 @@
             },
             {
               "id": "2026-12-08-1030-2",
-              "title": "청기홍기",
-              "subtitle": "",
-              "categoryId": "physical",
+              "title": "종이접기",
+              "subtitle": "크리스마스",
+              "categoryId": "cognitive",
               "groupIds": [
-                "mideum"
+                "sarang"
               ],
-              "staff": [],
-              "staffRole": "",
+              "staff": [
+                "김은비"
+              ],
+              "staffRole": "★준비",
               "location": "강당",
               "tags": [
-                "청기홍기",
-                "mideum",
-                "physical"
+                "종이접기",
+                "sarang",
+                "cognitive"
               ]
             },
             {
@@ -2690,7 +2692,7 @@
       "subtitle": "크리스마스",
       "categoryId": "cognitive",
       "groupIds": [
-        "sarang"
+        "mideum"
       ],
       "staff": [
         "김은비"
@@ -2699,7 +2701,7 @@
       "location": "강당",
       "tags": [
         "종이접기",
-        "sarang",
+        "mideum",
         "cognitive"
       ]
     },
@@ -2716,7 +2718,7 @@
       "subtitle": "맞춤형-활기담",
       "categoryId": "custom",
       "groupIds": [
-        "mideum"
+        "sarang"
       ],
       "staff": [
         "이현주"
@@ -2725,7 +2727,7 @@
       "location": "강당",
       "tags": [
         "요리조리쏙쏙",
-        "mideum",
+        "sarang",
         "custom"
       ]
     },
@@ -3128,19 +3130,21 @@
       "startMin": 630,
       "endMin": 690,
       "section": "오전",
-      "title": "청기홍기",
-      "subtitle": "",
-      "categoryId": "physical",
+      "title": "종이접기",
+      "subtitle": "크리스마스",
+      "categoryId": "cognitive",
       "groupIds": [
-        "mideum"
+        "sarang"
       ],
-      "staff": [],
-      "staffRole": "",
+      "staff": [
+        "김은비"
+      ],
+      "staffRole": "★준비",
       "location": "강당",
       "tags": [
-        "청기홍기",
-        "mideum",
-        "physical"
+        "종이접기",
+        "sarang",
+        "cognitive"
       ]
     },
     {
